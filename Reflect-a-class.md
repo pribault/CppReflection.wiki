@@ -7,7 +7,7 @@ To reflect a class you have to:
 * reflect attributes using the **REFLECT_ATTRIBUTE** macro
 * end reflection using the **END_REFLECTION** macro
 
-# Example:
+# Example
 ```
 #include <CppReflection/Reflectable.h>
 
